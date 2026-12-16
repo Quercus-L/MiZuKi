@@ -12,7 +12,6 @@ MiZuKi 是非官方粉丝项目，与哔哩哔哩、相关主播及所属团队�
 | [Google Brotli](https://github.com/google/brotli) | MIT；保留 Brotli Authors 声明及完整许可。 |
 | [pinyin-pro](https://github.com/zh-lx/pinyin-pro) 3.29.5 | MIT；使用本地打包的版本，保留上游版权及许可。 |
 
-其余旧项目的代码没有因为仓库可见、项目免费或署名而获得许可。公开快照需要逐项确认来源：仅发布有权发布的原创、独立实现或获准内容，不把旧提交历史和第三方原包一起公开。
 
 ## 本仓库的许可状态
 
