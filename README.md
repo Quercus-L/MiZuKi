@@ -30,6 +30,11 @@
 
 小博兔和横向胶囊两种悬浮窗都能拖到边缘收起，需要时再展开。从小窗可以打开表情栏、查看发言记录。大小、透明度和贴边时露出多少，都可以调。
 
+| 样式 | 展开 | 贴边收起 |
+| --- | --- | --- |
+| 小博兔 | <img src="floating-bunny-open.png" width="140" alt="小博兔悬浮窗展开"> | <img src="floating-bunny-docked.png" width="126" alt="小博兔悬浮窗贴边收起"> |
+| 横向胶囊 | <img src="floating-capsule-open.png" width="235" alt="横向胶囊悬浮窗展开"> | <img src="floating-capsule-docked.png" width="155" alt="横向胶囊悬浮窗贴边收起"> |
+
 ## 常用表情和发言记录
 
 表情栏默认显示「最近使用」和「收藏」。右键可收藏。固定表情栏后，遇到发送限频会提示等待；哪些表情能发仍以 B 站的账号和直播间权限为准。
