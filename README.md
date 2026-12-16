@@ -12,6 +12,8 @@
   <a href="https://github.com/QiNaYuL/MiZuKi-Release/issues/new/choose">反馈与建议</a>
 </p>
 
+MiZuKi 的自研部分完全使用 AI 制作。第三方库与素材另行列于[项目声明](NOTICE.md)。
+
 MiZuKi 最初是为弥月 Mizuki 的粉丝做的。除了陪小博兔看直播，你也可以把它带到其他 B 站直播间，给不同的房间设置常用表情、关注的用户和进房任务。
 
 > [!NOTE]
