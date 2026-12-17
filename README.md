@@ -1,6 +1,6 @@
 # MiZuKi
 
-给小博兔做的 B 站直播间扩展。支持周表显示、快捷表情栏、网页充电表情、弹幕与 SC 归档、用户标记、自动亲密度任务和红包提醒。
+支持周表显示、快捷表情栏、网页充电表情、弹幕与 SC 归档、用户标记、自动亲密度任务和红包提醒。
 
 [安装与更新](docs/INSTALL.md) · [隐私说明](PRIVACY.md) · [项目声明](NOTICE.md) · [反馈与建议](https://github.com/Quercus-L/MiZuKi/issues/new/choose)
 
