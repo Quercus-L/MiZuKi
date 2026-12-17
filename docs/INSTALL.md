@@ -2,7 +2,7 @@
 
 ## 首次安装
 
-1. 将 `MiZuKi-2.0.0.zip` 解压到准备长期保留的目录。
+1. 下载 [MiZuKi.zip](https://github.com/Quercus-L/MiZuKi/releases/download/v2.0.0/MiZuKi.zip)，解压到准备长期保留的目录。
 2. 在 Microsoft Edge 地址栏输入 `edge://extensions/`，开启「开发人员模式」。
 3. 点击「加载解压缩的扩展」，选择解压后的 `extension` 文件夹。这个文件夹里应直接包含 `manifest.json`。
 4. 打开或刷新 B 站直播间，点击 MiZuKi 浮窗打开面板。
