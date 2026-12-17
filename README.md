@@ -4,12 +4,12 @@
 
 ## 下载
 
-- [GitHub 下载 MiZuKi.zip](https://github.com/Quercus-L/MiZuKi/releases/download/v2.0.0/MiZuKi.zip)
+- [GitHub Releases](https://github.com/Quercus-L/MiZuKi/releases)（在最新正式版的 Assets／资源中下载 MiZuKi 签名 ZIP）
 - [蓝奏云下载文件夹（国内备用）](https://mizhuki.lanzoue.com/b01jtn15sd)（提取码：`2407`）
 
 ## 文档与反馈
 
-[2.0.0 发行说明](https://github.com/Quercus-L/MiZuKi/releases/tag/v2.0.0) · [安装与更新](docs/INSTALL.md) · [隐私说明](PRIVACY.md) · [项目声明](NOTICE.md) · [反馈与建议](https://github.com/Quercus-L/MiZuKi/issues/new/choose)
+[安装与更新](docs/INSTALL.md) · [隐私说明](PRIVACY.md) · [项目声明](NOTICE.md) · [反馈与建议](https://github.com/Quercus-L/MiZuKi/issues/new/choose)
 
 ## 为什么做 MiZuKi？
 
@@ -103,9 +103,9 @@ xbt原来你长这样，真是顶萌啊，我们重新认识一下吧😘😘�
 
 ## 安装与更新
 
-- **安装**：解压 MiZuKi 安装包，打开 Edge 的扩展管理页，开启「开发人员模式」，点击「加载解压缩的扩展」，选择解压后直接包含 `manifest.json` 的 `extension` 文件夹。
-- **更新方法一 · 手动覆盖**：解压发布者签名的新版 ZIP，退出浏览器并先备份旧 `extension`，再用新版的 `extension` 完整替换原文件夹。不卸载扩展、不改原路径，也不要套成 `extension/extension`。回到 Edge 扩展页重新加载，再刷新直播间。
-- **更新方法二 · 更新中心**：在 MiZuKi 的「系统设置 → 更新中心」选择签名 ZIP（无需解压），按提示选原安装目录和单独的备份目录。完成后，回到 Edge 扩展页重新加载，再刷新直播间。详见[安装与更新](docs/INSTALL.md#后续更新)。
+- **安装**：支持桌面版 Edge 和 Chrome 123+。解压安装包，打开对应浏览器的扩展管理页（`edge://extensions/` 或 `chrome://extensions/`），开启开发者模式，加载直接包含 `manifest.json` 的 `extension` 文件夹。
+- **更新方法一 · 手动覆盖**：解压发布者签名的新版 ZIP，退出浏览器并先备份旧 `extension`，再用新版的 `extension` 完整替换原文件夹。不卸载扩展、不改原路径，也不要套成 `extension/extension`。回到当前浏览器的扩展管理页重新加载，再刷新直播间。
+- **更新方法二 · 更新中心**：在 MiZuKi 的「系统设置 → 更新中心」选择签名 ZIP（无需解压），按提示选原安装目录和单独的备份目录。完成后，回到当前浏览器的扩展管理页重新加载，再刷新直播间。详见[安装与更新](docs/INSTALL.md#后续更新)。
 
 ## 反馈与建议
 
