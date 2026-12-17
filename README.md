@@ -5,7 +5,7 @@
 ## 下载
 
 - [GitHub 下载 MiZuKi.zip](https://github.com/Quercus-L/MiZuKi/releases/download/v2.0.0/MiZuKi.zip)
-- [蓝奏云下载（国内备用）](https://wwayy.lanzoue.com/i6LHc4k0zgqh)（提取码：`2407`）
+- [蓝奏云下载文件夹（国内备用）](https://mizhuki.lanzoue.com/b01jtn15sd)（提取码：`2407`）
 
 ## 文档与反馈
 
