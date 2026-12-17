@@ -2,7 +2,14 @@
 
 支持周表显示、快捷表情栏、网页充电表情、弹幕与 SC 归档、用户标记、自动亲密度任务和红包提醒。
 
-[GitHub 下载 MiZuKi.zip](https://github.com/Quercus-L/MiZuKi/releases/download/v2.0.0/MiZuKi.zip) · [蓝奏云下载（国内备用）](https://wwayy.lanzoue.com/i6LHc4k0zgqh)（提取码：`ei4f`） · [2.0.0 发行说明](https://github.com/Quercus-L/MiZuKi/releases/tag/v2.0.0) · [安装与更新](docs/INSTALL.md) · [隐私说明](PRIVACY.md) · [项目声明](NOTICE.md) · [反馈与建议](https://github.com/Quercus-L/MiZuKi/issues/new/choose)
+## 下载
+
+- [GitHub 下载 MiZuKi.zip](https://github.com/Quercus-L/MiZuKi/releases/download/v2.0.0/MiZuKi.zip)
+- [蓝奏云下载（国内备用）](https://wwayy.lanzoue.com/i6LHc4k0zgqh)（提取码：`ei4f`）
+
+## 文档与反馈
+
+[2.0.0 发行说明](https://github.com/Quercus-L/MiZuKi/releases/tag/v2.0.0) · [安装与更新](docs/INSTALL.md) · [隐私说明](PRIVACY.md) · [项目声明](NOTICE.md) · [反馈与建议](https://github.com/Quercus-L/MiZuKi/issues/new/choose)
 
 ## 为什么做 MiZuKi？
 
