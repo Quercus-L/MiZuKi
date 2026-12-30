@@ -1,0 +1,38 @@
+MiZuKi 来源与许可清单
+
+已附声明
+- pinyin-pro 3.29.5：MIT，Copyright (c) 2022-present zh-lx。来源 https://github.com/zh-lx/pinyin-pro ，使用 npm pinyin-pro@3.29.5 的 dist/index.js，原始文件和完整 MIT 许可保留于 extension/dashboard/rooms.js 的本地拼音匹配模块。
+- Bilibili+Emoji自用修改++源码.rar：MIT，Copyright (c) 2026 TaoTie。原文保留于 extension/emoji/LICENSE。
+- Google Brotli JS 解码器：MIT，Brotli Authors。来源 https://github.com/google/brotli/blob/5692e422da6af1e991f9182345d58df87866bc5e/js/decode.js ，调整导出名和单包输出限制。原文保留于 extension/vendor/LICENSE.brotli。
+
+小博兔外形参照用户提供的 #14 定稿，用矢量路径绘制。示例 PNG 和示例主播头像未打包。外形的再分发授权尚未确认。
+
+其他来源与包体说明
+- bili-auto-like.zip 对应 rees72925/bili-live-medal-helper 2.0.0，原包和对应 GitHub 树、README 未见适用的再分发许可。此版本独立替换了多处实现。
+- 整合代码和其余未更换的上游来源尚未全部核对。extension/lib/md5.js 已按 RFC 1321 算法描述独立编写，未采用 RFC 附录参考实现。
+- extension/icons 下旧图标已换成原创月牙轨道图标；矢量和复现工具见 tools/icon-source。内置提示音由代码合成，包内无音频样本。未打包用户表情、站点在线资源或用户数据。
+- 测试与开发依赖 fake-indexeddb、playwright-core、prettier 不在此包内。
+
+MiZuKi 自有代码采用下述 MIT 许可证，仅限 Quercus-L 有权授权的部分。第三方代码与素材仍受各自许可约束；本段不补授未确认权利。
+
+MIT License
+
+Copyright (c) 2026 Quercus-L
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
